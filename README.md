@@ -4,6 +4,8 @@
 
 [下载正式版](https://github.com/Xposed-Modules-Repo/io.github.howard_tse.colorosenhance/releases/latest) · [源码与详细说明](https://github.com/Howard-Tse/ColorOS-Enhance) · [问题反馈](https://github.com/Howard-Tse/ColorOS-Enhance/issues)
 
+[1.33.5 预发布版与更新说明](https://github.com/Howard-Tse/ColorOS-Enhance/releases/tag/89-1.33.5)。本轮补充新版固件的流体云兼容与安全模式。
+
 ## 流体云与媒体
 
 - **小胶囊**：可按比例或固定尺寸调节长高，设置横竖屏位置、文字滚动和切换行为。在全屏、最近任务或下拉面板等场景中，可配置胶囊与状态栏独立显示。
