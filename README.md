@@ -2,9 +2,9 @@
 
 自定义 ColorOS 的流体云、状态栏、控制中心、导航手势和全景息屏。支持 **ColorOS 16（Android 16）和 ColorOS 17（Android 17）**，需要支持 libxposed API 102 的 LSPosed。不同机型和固件的功能支持情况可能不同。
 
-[下载正式版](https://github.com/Xposed-Modules-Repo/io.github.howard_tse.colorosenhance/releases/latest) · [源码与详细说明](https://github.com/Howard-Tse/ColorOS-Enhance) · [问题反馈](https://github.com/Howard-Tse/ColorOS-Enhance/issues)
+[下载正式版](https://github.com/Xposed-Modules-Repo/io.github.howard_tse.colorosenhance/releases/latest) · [源码与详细说明](https://github.com/Howard-Tse/ColorOS-Enhance) · [问题反馈](https://github.com/Howard-Tse/ColorOS-Enhance/issues) · [QQ 交流群](https://qm.qq.com/q/I75BAhu9ak)
 
-[1.33.5 预发布版与更新说明](https://github.com/Howard-Tse/ColorOS-Enhance/releases/tag/89-1.33.5)。本轮补充新版固件的流体云兼容与安全模式。
+[1.33.6 预发布版与更新说明](https://github.com/Howard-Tse/ColorOS-Enhance/releases/tag/90-1.33.6)。本轮新增 QQ 群反馈入口和锁屏通知响铃与震动开关，并修复小横条与流体云显示问题。
 
 ## 流体云胶囊与展开卡片
 
