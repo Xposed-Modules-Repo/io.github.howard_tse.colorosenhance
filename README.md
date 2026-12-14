@@ -4,7 +4,16 @@
 
 [下载正式版](https://github.com/Xposed-Modules-Repo/io.github.howard_tse.colorosenhance/releases/latest) · [源码与详细说明](https://github.com/Howard-Tse/ColorOS-Enhance) · [问题反馈](https://github.com/Howard-Tse/ColorOS-Enhance/issues) · [QQ 交流群](https://qm.qq.com/q/I75BAhu9ak)
 
-[1.34.0 正式版与更新说明](https://github.com/Xposed-Modules-Repo/io.github.howard_tse.colorosenhance/releases/tag/94-1.34.0)。安装或升级后请完整重启手机。
+[1.34.0 正式版与更新说明](https://github.com/Xposed-Modules-Repo/io.github.howard_tse.colorosenhance/releases/tag/94-1.34.0) · [1.34.1 预发布版与更新说明](https://github.com/Howard-Tse/ColorOS-Enhance/releases/tag/95-1.34.1)
+
+安装或升级后请完整重启手机。正式版仍为 1.34.0。要试用 1.34.1，请从上方预发布链接下载，或在模块内开启「优先检查预发布版本」。
+
+## 1.34.1 预发布版变化
+
+- **媒体实时律动**新增「节奏增强强度」，设为 0% 可只保留基础律动。默认频段随柱数调整，已保存的频段优先。「弹簧周期」更名为「弹簧响应时长」，沿用原数值，响应更快。
+- **通知转流体云**减少原通知闪现及连续更新时的漏转、串消息和胶囊长度跳变。展开卡片和锁屏分组卡片翻页时，高度可跟随手势变化。可用「发送模块自测通知」体验长短消息切换和分组翻页。
+- **状态栏与导航**修复锁屏下拉控制中心时左侧系统图标消失、部分固件下拉面板运营商名称异常，以及从桌面再次打开应用时小横条偶尔未跟随动画的问题。
+- 补充部分 ColorOS 16 固件的流体云适配。
 
 ## 流体云胶囊与展开卡片
 
@@ -52,11 +61,11 @@
 - **设置备份与恢复**。支持按分类导出与导入 JSON。通知转流体云逐应用设置与导航栏留白规则可单独恢复，可选择覆盖、合并时本地优先或文件优先。完整备份电池需同时选择电池文字和状态栏图标，包含导入图片与部件。备份不含 PIN 凭据、LSPosed 授权或 Google 屏幕授权。
 - **安全模式**。检测到系统界面或系统桌面连续崩溃时，暂停对应作用域的模块功能。可在「模块状态」安排重试，相关异常会写入诊断 ZIP。
 
-从预发布版升级时，旧版电池、蓝牙整图需要按部件重新导入。实时网速和动态信息不再使用旧的静态整图。请保留原始素材，升级后重新导出备份。
+若仍使用 1.33 系列预发布版中的旧版电池或蓝牙整图，需按部件重新导入。实时网速和动态信息不再使用旧的静态整图。请保留原始素材，升级后重新导出备份。
 
 ## 安装与反馈
 
-1. 从上方链接下载并安装正式版 APK，在 LSPosed 启用模块并勾选所需作用域。
+1. 从上方链接选择正式版或预发布版，下载并安装 APK，在 LSPosed 启用模块并勾选所需作用域。
 2. 打开「ColorOS 增强」完成初始化，再完整重启手机。使用小横条应用转场时，需要「系统框架」「系统界面」和「系统桌面」作用域。
 3. 在独立应用或「系统设置 → 系统与更新」按需开启功能。旧包用户请先阅读[迁移说明](https://github.com/Howard-Tse/ColorOS-Enhance/blob/main/docs/MIGRATION.md)。
 
