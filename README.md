@@ -4,11 +4,18 @@
 
 [下载正式版](https://github.com/Xposed-Modules-Repo/io.github.howard_tse.colorosenhance/releases/latest) · [源码与详细说明](https://github.com/Howard-Tse/ColorOS-Enhance) · [问题反馈](https://github.com/Howard-Tse/ColorOS-Enhance/issues) · [QQ 交流群](https://qm.qq.com/q/I75BAhu9ak)
 
-[1.34.0 正式版与更新说明](https://github.com/Xposed-Modules-Repo/io.github.howard_tse.colorosenhance/releases/tag/94-1.34.0) · [1.34.1 预发布版与更新说明](https://github.com/Howard-Tse/ColorOS-Enhance/releases/tag/95-1.34.1)
+[1.34.0 正式版与更新说明](https://github.com/Xposed-Modules-Repo/io.github.howard_tse.colorosenhance/releases/tag/94-1.34.0) · [1.34.2 预发布版与更新说明](https://github.com/Howard-Tse/ColorOS-Enhance/releases/tag/96-1.34.2)
 
-安装或升级后请完整重启手机。正式版仍为 1.34.0。要试用 1.34.1，请从上方预发布链接下载，或在模块内开启「优先检查预发布版本」。
+安装或升级后请完整重启手机。覆盖安装 1.34.2 后，建议先打开模块，在「模块状态」确认「激活标记已就绪」再重启。正式版仍为 1.34.0。要试用 1.34.2，请从上方预发布链接下载，或在模块内开启「优先检查预发布版本」。
 
-## 1.34.1 预发布版变化
+## 1.34.2 预发布版变化
+
+- **通知胶囊自动隐藏**默认关闭。在「流体云 → 通知转流体云 → 卡片显示」开启，可分别设置滚动结束后的停留时间和静止文字的显示时间。默认隐藏胶囊并保留卡片，也可暂时让位、滑动找回，或结束转换、恢复原通知。
+- **网络字标与电池**支持更多显示方式。可在「网络文字高级设置」中微调自动字宽或将手动字宽设为 60%–150%。iOS 27 电池区分充电中、已充满和暂停充电，支持动画预览。接电达到 100% 时，内显数字居中并隐藏闪电。
+- **面板和转场**改进下拉流畅度、锁屏图标位置、媒体律动和小横条转场。控制中心竖屏磁贴全部可见时，上滑一次即可收起。
+- **系统兼容性**补充部分 ColorOS 17.0.2.300 固件的流体云适配，修复部分 ColorOS 16 固件的展开卡片边框错位。覆盖安装会检查并尝试恢复缺失的激活标记。
+
+### 本轮预发布版还包含以下更新
 
 - **媒体实时律动**新增「节奏增强强度」，设为 0% 可只保留基础律动。默认频段随柱数调整，已保存的频段优先。「弹簧周期」更名为「弹簧响应时长」，沿用原数值，响应更快。
 - **通知转流体云**减少原通知闪现及连续更新时的漏转、串消息和胶囊长度跳变。展开卡片和锁屏分组卡片翻页时，高度可跟随手势变化。可用「发送模块自测通知」体验长短消息切换和分组翻页。
